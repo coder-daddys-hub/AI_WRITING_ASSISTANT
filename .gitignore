@@ -22,3 +22,4 @@ Thumbs.db
 # Misc caches
 .cache/
 .vscode-test/
+.vscode/*
